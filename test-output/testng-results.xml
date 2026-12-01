@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T10:07:23 IST" name="Default suite" finished-at="2026-12-01T10:07:29 IST" duration-ms="6019">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T10:07:23 IST" name="Default test" finished-at="2026-12-01T10:07:29 IST" duration-ms="6019">
+      <class name="api.test.StoreTests">
+        <test-method is-config="true" signature="setUpData()[pri:0, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:23 IST" name="setUpData" finished-at="2026-12-01T10:07:24 IST" duration-ms="717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpData -->
+        <test-method signature="verifyPostStore()[pri:1, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:24 IST" name="verifyPostStore" finished-at="2026-12-01T10:07:27 IST" duration-ms="3105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPostStore -->
+        <test-method signature="verifyGetStoreByID()[pri:2, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:27 IST" name="verifyGetStoreByID" finished-at="2026-12-01T10:07:28 IST" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGetStoreByID -->
+        <test-method signature="verifyDeleteStoreByID()[pri:3, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:28 IST" name="verifyDeleteStoreByID" finished-at="2026-12-01T10:07:28 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteStoreByID -->
+        <test-method signature="verifyStoreAfterDeletion()[pri:4, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:28 IST" name="verifyStoreAfterDeletion" finished-at="2026-12-01T10:07:28 IST" duration-ms="271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStoreAfterDeletion -->
+        <test-method signature="verifyGetStoreInventory()[pri:5, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:28 IST" name="verifyGetStoreInventory" finished-at="2026-12-01T10:07:29 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGetStoreInventory -->
+        <test-method signature="verifyGetStoreWithNonexistentID()[pri:6, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:29 IST" name="verifyGetStoreWithNonexistentID" finished-at="2026-12-01T10:07:29 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGetStoreWithNonexistentID -->
+        <test-method signature="verifyDeleteStoreWithNonexistentID()[pri:7, instance:api.test.StoreTests@15ff3e9e]" started-at="2026-12-01T10:07:29 IST" name="verifyDeleteStoreWithNonexistentID" finished-at="2026-12-01T10:07:29 IST" duration-ms="398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteStoreWithNonexistentID -->
+      </class> <!-- api.test.StoreTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
